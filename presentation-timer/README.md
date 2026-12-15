@@ -2,6 +2,12 @@
 
 발표시간과 질의시간을 재는 원형 카운트다운 타이머입니다. Windows 데스크톱 앱(Electron)과 웹 버전이 있습니다.
 
+## 다운로드 (Windows)
+
+**[PresentationTimer-Setup-1.1.0.exe 내려받기](https://github.com/doisun-www/doisun/raw/presentation-timer/presentation-timer/release/PresentationTimer-Setup-1.1.0.exe)** (64비트, 약 77MB)
+
+받은 파일을 실행해 설치하세요. 코드 서명이 없어 Windows가 "PC 보호" 경고를 띄우면 **추가 정보 → 실행**을 누르면 됩니다. 설치 후 바탕화면과 시작 메뉴에 "발표 타이머" 바로가기가 생깁니다.
+
 ## 기능
 
 - 시작 / 멈춤 / 종료, 발표시간·질의시간 설정(분·초, 빠른 선택)
